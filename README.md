@@ -1,6 +1,6 @@
-# 🧠 Athlete Performance Analysis (EDA + Hypothesis Testing)
+# Athlete Performance Analysis (EDA + Hypothesis Testing)
 
-## 📌 Project Overview
+## Project Overview
 
 This project explores physiological data of athletes to uncover patterns, relationships, and differences between **endurance** and **non-endurance** sports.
 
@@ -8,7 +8,7 @@ The analysis combines **Exploratory Data Analysis (EDA)** with **statistical hyp
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 * Perform detailed EDA on athlete data
 * Identify relationships between physiological variables
@@ -18,7 +18,7 @@ The analysis combines **Exploratory Data Analysis (EDA)** with **statistical hyp
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 The dataset contains athlete measurements including:
 
@@ -84,7 +84,7 @@ There is **no statistically significant difference** in hemoglobin levels betwee
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 * Python
 * Pandas
@@ -96,7 +96,7 @@ There is **no statistically significant difference** in hemoglobin levels betwee
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 athlete-eda-analysis/
